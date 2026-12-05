@@ -1,0 +1,14 @@
+                ListNode* temp = current->next;
+            } else{
+                current->next = temp->next;
+                delete temp;
+        }
+            if(current->val == current->next->val){
+        while(current && current->next){
+        ListNode* current = head;
+    ListNode* deleteDuplicates(ListNode* head) {
+public:
+class Solution {
+ */
+                current = current->next;
+            }

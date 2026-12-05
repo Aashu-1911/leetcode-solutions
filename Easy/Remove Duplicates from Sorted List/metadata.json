@@ -1,0 +1,13 @@
+{
+  "title": "Remove Duplicates from Sorted List",
+  "slug": "remove-duplicates-from-sorted-list",
+  "difficulty": "Easy",
+  "language": "Unknown",
+  "runtime": "N/A",
+  "memory": "N/A",
+  "topics": [
+    "Linked List"
+  ],
+  "url": "https://leetcode.com/problems/remove-duplicates-from-sorted-list/",
+  "submitted_at": "2026-12-05T12:53:13.786Z"
+}
