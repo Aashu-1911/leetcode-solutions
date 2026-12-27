@@ -1,0 +1,14 @@
+{
+  "title": "Remove Linked List Elements",
+  "slug": "remove-linked-list-elements",
+  "difficulty": "Easy",
+  "language": "Unknown",
+  "runtime": "N/A",
+  "memory": "N/A",
+  "topics": [
+    "Linked List",
+    "Recursion"
+  ],
+  "url": "https://leetcode.com/problems/remove-linked-list-elements/",
+  "submitted_at": "2026-12-27T16:55:28.323Z"
+}
