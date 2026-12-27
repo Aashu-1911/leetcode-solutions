@@ -1,0 +1,15 @@
+        ListNode* curr = head;
+    ListNode* reverseList(ListNode* head) {
+public:
+ */
+class Solution {
+        ListNode* prev = NULL;
+        ListNode* temp ;
+        while(curr){
+            temp = curr -> next;
+            curr->next = prev;
+            prev = curr;
+        }
+            curr = temp;
+        return prev;
+    }

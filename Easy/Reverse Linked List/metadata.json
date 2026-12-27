@@ -1,0 +1,14 @@
+{
+  "title": "Reverse Linked List",
+  "slug": "reverse-linked-list",
+  "difficulty": "Easy",
+  "language": "Unknown",
+  "runtime": "N/A",
+  "memory": "N/A",
+  "topics": [
+    "Linked List",
+    "Recursion"
+  ],
+  "url": "https://leetcode.com/problems/reverse-linked-list/",
+  "submitted_at": "2026-12-27T17:30:35.424Z"
+}
