@@ -1,15 +1,15 @@
+        while(temp->next){
             if(temp->next->val == val){
-                ListNode* t  = temp->next;
-                temp->next = temp->next->next;
-        ListNode*temp = head;
-        while(temp && temp->next){
-        }
-            head = head->next;
-            delete t;
+                ListNode* t = temp->next;
+                temp->next = t->next;
                 delete t;
-            } else{
+            }else{
                 temp = temp->next;
-            }
-            
-        }
-        return head;
+        ListNode dummy(0, head);
+        ListNode* temp = &dummy;
+
+public:
+    ListNode* removeElements(ListNode* head, int val) {
+ * };
+ */
+class Solution {
