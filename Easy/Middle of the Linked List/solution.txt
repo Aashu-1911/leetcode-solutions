@@ -1,0 +1,15 @@
+
+        while(temp){
+            count++;
+        }
+            temp = temp->next;
+        ListNode* st = head;
+        while(tar--){
+        ListNode* temp = head;
+            st = st->next;
+        }
+        return st;
+    }
+        int tar = count/2;
+        
+};
