@@ -1,15 +1,15 @@
+    ListNode* middleNode(ListNode* head) {
+        ListNode* slow = head;
+        ListNode* fast = head;
 
-        while(temp){
-            count++;
+        while(fast && fast->next){
+            slow = slow->next;
         }
-            temp = temp->next;
-        ListNode* st = head;
-        while(tar--){
-        ListNode* temp = head;
-            st = st->next;
-        }
-        return st;
+            fast = fast->next->next;
+class Solution {
+public:
+ *     ListNode(int x, ListNode *next) : val(x), next(next) {}
+ * };
+ */
+        return slow;
     }
-        int tar = count/2;
-        
-};
