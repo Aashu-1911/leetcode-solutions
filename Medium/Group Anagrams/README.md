@@ -10,8 +10,8 @@
 - Sorting
 
 ## Performance
-- Runtime: 14 ms
-- Memory: 26.3 MB
+- Runtime: N/A
+- Memory: N/A
 
 ## Approach
 *Write your approach or insights here.*
