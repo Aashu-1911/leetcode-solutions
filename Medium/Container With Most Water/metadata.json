@@ -2,14 +2,14 @@
   "title": "Container With Most Water",
   "slug": "container-with-most-water",
   "difficulty": "Medium",
-  "language": "Unknown",
-  "runtime": "0 ms",
-  "memory": "63 MB",
+  "language": "C++",
+  "runtime": "2 ms",
+  "memory": "62.9 MB",
   "topics": [
     "Array",
     "Two Pointers",
     "Greedy"
   ],
   "url": "https://leetcode.com/problems/container-with-most-water/",
-  "submitted_at": "2026-10-22T10:50:47.514Z"
+  "submitted_at": "2026-12-28T15:00:13.236Z"
 }
