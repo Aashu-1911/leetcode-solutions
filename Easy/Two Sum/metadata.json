@@ -3,12 +3,12 @@
   "slug": "two-sum",
   "difficulty": "Easy",
   "language": "Unknown",
-  "runtime": "N/A",
-  "memory": "N/A",
+  "runtime": "1 ms",
+  "memory": "15 MB",
   "topics": [
     "Array",
     "Hash Table"
   ],
   "url": "https://leetcode.com/problems/two-sum/",
-  "submitted_at": "2026-08-05T17:11:13.573Z"
+  "submitted_at": "2026-12-28T13:18:02.296Z"
 }
