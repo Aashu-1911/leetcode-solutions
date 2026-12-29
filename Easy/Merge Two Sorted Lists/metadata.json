@@ -2,13 +2,13 @@
   "title": "Merge Two Sorted Lists",
   "slug": "merge-two-sorted-lists",
   "difficulty": "Easy",
-  "language": "Unknown",
-  "runtime": "N/A",
-  "memory": "N/A",
+  "language": "C++",
+  "runtime": "0 ms",
+  "memory": "19.3 MB",
   "topics": [
     "Linked List",
     "Recursion"
   ],
   "url": "https://leetcode.com/problems/merge-two-sorted-lists/",
-  "submitted_at": "2026-12-05T12:24:17.475Z"
+  "submitted_at": "2026-12-29T06:45:07.996Z"
 }

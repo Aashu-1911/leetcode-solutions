@@ -1,15 +1,15 @@
 # Merge Two Sorted Lists
 
 **Difficulty:** Easy
-**Language:** Unknown
+**Language:** C++
 
 ## Topics
 - Linked List
 - Recursion
 
 ## Performance
-- Runtime: N/A
-- Memory: N/A
+- Runtime: 0 ms
+- Memory: 19.3 MB
 
 ## Approach
 *Write your approach or insights here.*
