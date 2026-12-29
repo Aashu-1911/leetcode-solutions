@@ -1,17 +1,17 @@
 # Linked List Cycle
 
 **Difficulty:** Easy
-**Language:** Unknown
+**Language:** C++
 
 ## Topics
 - Hash Table
 - Linked List
 - Two Pointers
-- Floyd&#x27;s Cycle Finding Algorithm
+- Floyd's Cycle Finding Algorithm
 
 ## Performance
-- Runtime: N/A
-- Memory: N/A
+- Runtime: 9 ms
+- Memory: 12 MB
 
 ## Approach
 *Write your approach or insights here.*

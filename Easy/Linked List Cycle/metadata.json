@@ -2,9 +2,9 @@
   "title": "Linked List Cycle",
   "slug": "linked-list-cycle",
   "difficulty": "Easy",
-  "language": "Unknown",
-  "runtime": "N/A",
-  "memory": "N/A",
+  "language": "C++",
+  "runtime": "9 ms",
+  "memory": "12 MB",
   "topics": [
     "Hash Table",
     "Linked List",
@@ -12,5 +12,5 @@
     "Floyd's Cycle Finding Algorithm"
   ],
   "url": "https://leetcode.com/problems/linked-list-cycle/",
-  "submitted_at": "2026-12-06T13:49:06.247Z"
+  "submitted_at": "2026-12-29T06:58:29.648Z"
 }
