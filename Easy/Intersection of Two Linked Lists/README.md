@@ -9,7 +9,7 @@
 - Two Pointers
 
 ## Performance
-- Runtime: 58 ms
+- Runtime: 54 ms
 - Memory: 23.9 MB
 
 ## Approach

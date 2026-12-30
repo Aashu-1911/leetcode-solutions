@@ -13,10 +13,6 @@ public:
         ListNode* t2 = headB;
         
         while(t1 != t2){
-            
-            if(!t1 && !t2){
-                return NULL;
-            }
             if(!t1){
                 t1 = headB;
             } else{

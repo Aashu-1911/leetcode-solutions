@@ -3,7 +3,7 @@
   "slug": "intersection-of-two-linked-lists",
   "difficulty": "Easy",
   "language": "C++",
-  "runtime": "58 ms",
+  "runtime": "54 ms",
   "memory": "23.9 MB",
   "topics": [
     "Hash Table",
@@ -11,5 +11,5 @@
     "Two Pointers"
   ],
   "url": "https://leetcode.com/problems/intersection-of-two-linked-lists/",
-  "submitted_at": "2026-12-30T03:25:02.965Z"
+  "submitted_at": "2026-12-30T03:31:53.514Z"
 }
