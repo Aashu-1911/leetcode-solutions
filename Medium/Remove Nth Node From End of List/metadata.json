@@ -1,0 +1,14 @@
+{
+  "title": "Remove Nth Node From End of List",
+  "slug": "remove-nth-node-from-end-of-list",
+  "difficulty": "Medium",
+  "language": "C++",
+  "runtime": "0 ms",
+  "memory": "14.9 MB",
+  "topics": [
+    "Linked List",
+    "Two Pointers"
+  ],
+  "url": "https://leetcode.com/problems/remove-nth-node-from-end-of-list/",
+  "submitted_at": "2026-12-30T14:03:06.090Z"
+}
