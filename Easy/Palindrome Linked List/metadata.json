@@ -1,0 +1,16 @@
+{
+  "title": "Palindrome Linked List",
+  "slug": "palindrome-linked-list",
+  "difficulty": "Easy",
+  "language": "C++",
+  "runtime": "1 ms",
+  "memory": "118 MB",
+  "topics": [
+    "Linked List",
+    "Two Pointers",
+    "Stack",
+    "Recursion"
+  ],
+  "url": "https://leetcode.com/problems/palindrome-linked-list/",
+  "submitted_at": "2026-12-30T13:38:16.211Z"
+}
