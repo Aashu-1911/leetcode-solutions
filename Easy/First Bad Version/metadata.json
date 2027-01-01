@@ -1,0 +1,14 @@
+{
+  "title": "First Bad Version",
+  "slug": "first-bad-version",
+  "difficulty": "Easy",
+  "language": "C++",
+  "runtime": "1 ms",
+  "memory": "7.7 MB",
+  "topics": [
+    "Binary Search",
+    "Interactive"
+  ],
+  "url": "https://leetcode.com/problems/first-bad-version/",
+  "submitted_at": "2027-01-01T23:11:03.494Z"
+}
