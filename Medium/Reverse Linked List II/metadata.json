@@ -1,0 +1,13 @@
+{
+  "title": "Reverse Linked List II",
+  "slug": "reverse-linked-list-ii",
+  "difficulty": "Medium",
+  "language": "C++",
+  "runtime": "0 ms",
+  "memory": "11.3 MB",
+  "topics": [
+    "Linked List"
+  ],
+  "url": "https://leetcode.com/problems/reverse-linked-list-ii/",
+  "submitted_at": "2027-01-01T23:44:17.441Z"
+}
