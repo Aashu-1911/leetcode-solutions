@@ -9,7 +9,7 @@
 
 ## Performance
 - Runtime: 0 ms
-- Memory: 16.4 MB
+- Memory: 16.3 MB
 
 ## Approach
 *Write your approach or insights here.*

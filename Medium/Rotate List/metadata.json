@@ -4,11 +4,11 @@
   "difficulty": "Medium",
   "language": "C++",
   "runtime": "0 ms",
-  "memory": "16.4 MB",
+  "memory": "16.3 MB",
   "topics": [
     "Linked List",
     "Two Pointers"
   ],
   "url": "https://leetcode.com/problems/rotate-list/",
-  "submitted_at": "2027-01-02T00:27:08.396Z"
+  "submitted_at": "2027-01-02T00:38:54.546Z"
 }
