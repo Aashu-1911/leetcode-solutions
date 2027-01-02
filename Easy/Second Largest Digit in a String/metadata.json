@@ -1,0 +1,14 @@
+{
+  "title": "Second Largest Digit in a String",
+  "slug": "second-largest-digit-in-a-string",
+  "difficulty": "Easy",
+  "language": "C++",
+  "runtime": "0 ms",
+  "memory": "9.3 MB",
+  "topics": [
+    "Hash Table",
+    "String"
+  ],
+  "url": "https://leetcode.com/problems/second-largest-digit-in-a-string/",
+  "submitted_at": "2027-01-02T13:05:40.699Z"
+}
